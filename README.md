@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/windows fundamentals banner.png" alt="Windows Fundamentals Lab" width="100%">
+</p>
+
 # 🪟 Windows Fundamentals Lab
 
 > A hands-on walkthrough of Windows 11 internals from a security perspective: folder structure, NTFS permissions, user and group management, UAC, Task Manager, System Configuration, Windows Security, and network troubleshooting.
